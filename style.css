@@ -83,6 +83,18 @@ a { color: inherit; text-decoration: none; }
 .join { background: linear-gradient(135deg, var(--teal), #2a7fba); color: #fff; }
 .join p { margin: 8px 0 28px; }
 
+/* Social buttons */
+.socials { display: flex; gap: 14px; justify-content: center; flex-wrap: wrap; }
+.social { display: inline-flex; align-items: center; gap: 10px; padding: 14px 26px; border-radius: 999px; font-weight: 700; color: #fff; transition: transform .2s, box-shadow .2s; }
+.social:hover { transform: translateY(-2px); box-shadow: 0 8px 20px rgba(0,0,0,.25); }
+.social svg { width: 22px; height: 22px; fill: currentColor; }
+.social.yt { background: #ff0033; }
+.social.tt { background: #000; }
+.social.fb { background: #1877f2; }
+.footer-icons { display: flex; gap: 18px; justify-content: center; margin-bottom: 10px; }
+.footer-icons svg { width: 24px; height: 24px; fill: #b9d7ff; transition: fill .2s; }
+.footer-icons a:hover svg { fill: var(--teal); }
+
 footer { background: var(--navy); color: #fff; text-align: center; padding: 26px; opacity: .95; font-size: .9rem; }
 
 /* Phones */
