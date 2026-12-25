@@ -29,10 +29,12 @@ a { color: inherit; text-decoration: none; }
 .nav nav a:not(.btn):hover { color: var(--teal); }
 
 /* Welcome section */
-.hero { position: relative; min-height: 88vh; display: flex; align-items: center; padding: 60px 6% 220px; color: #fff; overflow: hidden;
+.hero { position: relative; min-height: 88vh; display: flex; align-items: center; padding: 60px 6% 120px; color: #fff; overflow: hidden;
   gap: 40px; justify-content: space-between;
-  background: radial-gradient(ellipse at 75% 40%, rgba(30,143,255,.35), transparent 60%),
-              linear-gradient(180deg, #0a1a3a 0%, #071226 60%, #050b18 100%); }
+  background:
+    linear-gradient(90deg, rgba(5,11,24,.92) 0%, rgba(5,11,24,.7) 45%, rgba(5,11,24,.35) 100%),
+    linear-gradient(180deg, rgba(5,11,24,0) 55%, #050b18 100%),
+    url("images/hero-bg.webp") center top / cover no-repeat, #050b18; }
 .hero-logo { position: relative; z-index: 2; width: min(420px, 40vw); filter: drop-shadow(0 0 40px rgba(34,195,255,.45)); }
 .hero-text { max-width: 640px; position: relative; z-index: 2; }
 .tag { display: inline-block; letter-spacing: .15em; text-transform: uppercase; border: 1px solid rgba(34,195,255,.5); background: rgba(34,195,255,.12); padding: 6px 16px; border-radius: 999px; font-size: .9rem; margin-bottom: 18px; }
@@ -41,7 +43,7 @@ a { color: inherit; text-decoration: none; }
 .hero h1 span { background: linear-gradient(180deg, #22c3ff, #1e6bff); -webkit-background-clip: text; background-clip: text; color: transparent; }
 .lead { font-size: 1.15rem; opacity: .95; margin-bottom: 30px; }
 .hero-buttons { display: flex; gap: 14px; flex-wrap: wrap; }
-.skyline { position: absolute; left: 0; bottom: 0; width: 100%; height: 220px; }
+.skyline { display: none; position: absolute; left: 0; bottom: 0; width: 100%; height: 220px; }
 
 /* Sections */
 .section { padding: 80px 6%; text-align: center; }
