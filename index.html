@@ -1,8 +1,134 @@
 <!DOCTYPE html>
-<html>
-  <head><title>CityPool</title></head>
-  <body>
-    <h1>Welcome to CityPool</h1>
-    <p>I make videos about countries and cities.</p>
-  </body>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CityPool – Videos about countries and cities</title>
+  <meta name="description" content="CityPool makes short, fun videos about the world's countries and cities: facts, culture, food and hidden places.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;800;900&display=swap" rel="stylesheet">
+  <link rel="icon" href="images/favicon.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Top menu -->
+  <header class="nav">
+    <a href="#" class="logo">
+      <img src="images/citypool-logo.webp" alt="CityPool logo">
+      <b>City<span>Pool</span></b>
+    </a>
+    <nav>
+      <a href="#cities">Cities</a>
+      <a href="#videos">Videos</a>
+      <a href="#about">About</a>
+      <a href="#join" class="btn small">Subscribe</a>
+    </nav>
+  </header>
+
+  <!-- Big welcome section -->
+  <section class="hero">
+    <div class="hero-text">
+      <p class="tag">Cities &bull; Places &bull; People &bull; Stories</p>
+      <h1>CITY<span>POOL</span></h1>
+      <p class="motto">Explore a bigger world</p>
+      <p class="lead">I make videos about countries and cities: surprising facts, culture, food, and the hidden places most tourists never see.</p>
+      <div class="hero-buttons">
+        <a href="#videos" class="btn">Watch the videos</a>
+        <a href="#cities" class="btn ghost">Explore cities</a>
+      </div>
+    </div>
+    <img class="hero-logo" src="images/citypool-logo.webp" alt="CityPool logo: famous city skylines above a glowing world map">
+    <svg class="skyline" viewBox="0 0 1200 220" preserveAspectRatio="none" aria-hidden="true">
+      <path fill="#0d2347" d="M0 220 V140 H60 V90 H90 V140 H140 V60 H170 V30 H180 V60 H210 V140 H260 V110 H320 V140 H360 V70 H400 V140 H450 V100 H470 V50 H480 V100 H500 V140 H560 V120 H620 V80 H660 V140 H720 V40 H730 V20 H740 V40 H750 V140 H800 V100 H860 V140 H900 V60 H940 V140 H990 V110 H1040 V140 H1080 V80 H1120 V140 H1200 V220 Z"/>
+      <path fill="#050b18" d="M0 220 V170 H80 V150 H130 V170 H220 V140 H280 V170 H380 V150 H440 V170 H540 V145 H600 V170 H700 V150 H780 V170 H880 V140 H950 V170 H1050 V150 H1120 V170 H1200 V220 Z"/>
+    </svg>
+  </section>
+
+  <!-- Featured cities -->
+  <section id="cities" class="section">
+    <h2>Featured cities</h2>
+    <p class="sub">Tap a city to see what makes it special.</p>
+    <div class="grid">
+      <article class="card c1">
+        <span class="badge">Japan</span>
+        <h3>Tokyo</h3>
+        <p>The biggest city on Earth, where trains are almost never late.</p>
+      </article>
+      <article class="card c2">
+        <span class="badge">France</span>
+        <h3>Paris</h3>
+        <p>The Eiffel Tower was meant to be temporary. It stayed.</p>
+      </article>
+      <article class="card c3">
+        <span class="badge">India</span>
+        <h3>Mumbai</h3>
+        <p>Home of Bollywood and the famous dabbawalas lunch delivery.</p>
+      </article>
+      <article class="card c4">
+        <span class="badge">USA</span>
+        <h3>New York</h3>
+        <p>Over 800 languages are spoken in this one city.</p>
+      </article>
+      <article class="card c5">
+        <span class="badge">UAE</span>
+        <h3>Dubai</h3>
+        <p>From desert village to skyscraper city in about 50 years.</p>
+      </article>
+      <article class="card c6">
+        <span class="badge">Brazil</span>
+        <h3>Rio de Janeiro</h3>
+        <p>Mountains, beaches and the biggest carnival in the world.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- Videos -->
+  <section id="videos" class="section dark">
+    <h2>Latest videos</h2>
+    <p class="sub">New Shorts every week.</p>
+    <div class="videos">
+      <div class="video">
+        <div class="thumb t1"><span class="play">▶</span></div>
+        <h3>Why Tokyo trains are never late</h3>
+      </div>
+      <div class="video">
+        <div class="thumb t2"><span class="play">▶</span></div>
+        <h3>The smallest country in the world</h3>
+      </div>
+      <div class="video">
+        <div class="thumb t3"><span class="play">▶</span></div>
+        <h3>A city with no cars at all</h3>
+      </div>
+    </div>
+    <a href="#" class="btn">See all videos on YouTube</a>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="section about">
+    <div>
+      <h2>About CityPool</h2>
+      <p>CityPool is a channel for curious people. Every video takes you to a new country or city and shows you something you didn't know, in a minute or less.</p>
+      <p>No boring history lessons. Just the stories, facts and places that make the world amazing.</p>
+    </div>
+    <div class="stats">
+      <div><strong>195</strong><span>countries to explore</span></div>
+      <div><strong>60s</strong><span>per video</span></div>
+      <div><strong>1</strong><span>new place every week</span></div>
+    </div>
+  </section>
+
+  <!-- Subscribe -->
+  <section id="join" class="section join">
+    <h2>Travel the world with me</h2>
+    <p>Subscribe on YouTube so you never miss a new city.</p>
+    <a href="#" class="btn">Subscribe on YouTube</a>
+  </section>
+
+  <footer>
+    <p>© 2026 CityPool · Made with curiosity</p>
+  </footer>
+
+</body>
 </html>
